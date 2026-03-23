@@ -1,0 +1,39 @@
+# Your tech stack — the learning skill uses this to suggest relevant topics
+# and ground teaching in your actual tools. Update with your own stack.
+
+app:
+  - Ruby 3.x          # or Python, Go, TypeScript, etc.
+  - Rails 7.x         # or Django, Express, Next.js, etc.
+  - Sidekiq            # or Celery, BullMQ, etc.
+  - PostgreSQL         # or MySQL, MongoDB, etc.
+  - Redis
+
+infrastructure:
+  - Kubernetes         # or ECS, Nomad, etc.
+  - Terraform          # or Pulumi, CloudFormation, etc.
+  - GitHub Actions     # or GitLab CI, CircleCI, etc.
+
+observability:
+  - Datadog            # or Grafana, New Relic, etc.
+  - OpenTelemetry
+
+# Career growth horizons — used by the learning skill to weight topic suggestions
+# toward skills that compound over time, not just current-stack depth.
+growth:
+  3y:  # Senior/Staff IC — deep systems ownership
+    - system design (capacity planning, SLOs, failure domains)
+    - database internals (query planners, replication topologies, schema evolution)
+    - security engineering (threat modeling, supply chain, zero trust)
+    - performance engineering (profiling, benchmarking, tail latency)
+    - distributed systems fundamentals (consensus, CRDTs, event sourcing)
+  5y:  # Staff+ / Architect — cross-team technical leverage
+    - platform thinking (internal APIs, developer experience, paved roads)
+    - data architecture (data contracts, lake/warehouse, streaming vs batch)
+    - cost engineering (cloud economics, FinOps, build vs buy)
+    - technical strategy (RFC processes, migration planning, tech radar ownership)
+    - AI/ML integration (LLM ops, prompt engineering at scale, agent architectures)
+  10y: # Principal / CTO-track — organizational technical leadership
+    - engineering culture (hiring, growth frameworks, incident culture)
+    - systems of systems (multi-region, multi-cloud, regulatory architecture)
+    - technology due diligence (M&A tech assessment, build vs buy at org scale)
+    - industry trends (protocol evolution, platform shifts, compute paradigms)

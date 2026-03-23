@@ -1,0 +1,22 @@
+blogs:
+  - shopify.engineering
+  - tenderlovemaking.com
+  - eileencodes.com
+  - martinfowler.com
+  - brandur.org
+  - brooker.co.za/blog
+  - portswigger.net/research
+  - auth0.com/blog
+  - fly.io/blog
+  - johnnunemaker.com
+  - github.blog/engineering
+  - github.blog/changelog
+  - simonwillison.net
+  - anthropic.com/research
+  - world.hey.com/dhh
+  - karpathy.github.io
+  - humanlayer.dev
+
+radar:
+  url: https://www.thoughtworks.com/radar
+  rings: [Adopt, Trial]
